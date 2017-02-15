@@ -1,2 +1,3 @@
 - modify your Network settings in the VirtualBox application to: Host port 3022, guest port 22, name ssh, other left blank.
 - ssh with: ```ssh -p 3022 user@127.0.0.1``` 
+- scp with: ```ssh -P ...``` (note capital P instead of lowercase)
