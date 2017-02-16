@@ -10,5 +10,4 @@ Welcome to the labyrinth wiki!
 
 [[How to share your laptop's internet connection to the BBB | How to share your laptop's internet connection to the BBB]]
 
-[[How to install and set up ROS Kinetic on BBB | How to install and set up ROS Kinetic on BBB
-]]
+[[How to install and set up ROS Kinetic on BBB | How to install and set up ROS Kinetic on BBB]]
