@@ -1,0 +1,2 @@
+- Plug in the Beaglebone Black via USB to your computer
+- ```ssh ubuntu@192.168.7.2``` password is "temppwd"
