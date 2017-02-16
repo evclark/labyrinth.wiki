@@ -5,3 +5,5 @@ Welcome to the labyrinth wiki!
 [[How to SSH and SCP into Ubuntu Virtual Machine guest | How to SSH and SCP into Ubuntu Virtual Machine guest ]]
 
 [[How to flash the BeagleBone Black with Ubuntu | How to flash the BeagleBone Black with Ubuntu]]
+
+[[How to log into the BeagleBone Black | How to log into the BeagleBone Black]]
