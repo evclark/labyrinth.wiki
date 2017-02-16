@@ -7,3 +7,6 @@ Welcome to the labyrinth wiki!
 [[How to flash the BeagleBone Black with Ubuntu | How to flash the BeagleBone Black with Ubuntu]]
 
 [[How to log into the BeagleBone Black | How to log into the BeagleBone Black]]
+
+[[How to share your laptop's internet connection to the BBB | How to share your laptop's internet connection to the BBB]]
+
