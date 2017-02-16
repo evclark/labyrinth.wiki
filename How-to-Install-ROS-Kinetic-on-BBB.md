@@ -22,3 +22,8 @@ Before you can use ROS, you will need to initialize rosdep. rosdep enables you t
 sudo rosdep init
 rosdep update
 ```
+
+#Automatically load the ROS environment in each new shell
+ROS needs the proper ROS environment to be loaded in each shell you want to run it on. In our case, we only have 1 environment (basic Kinetic), so we'll just add it to every shell.
+
+Use your favorite editor to add the following line to the end of your ~/.bashrc: ```source /opt/ros/kinetic/setup.bash```
