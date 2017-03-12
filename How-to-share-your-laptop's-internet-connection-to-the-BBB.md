@@ -10,7 +10,7 @@ route add default gw 192.168.7.1
 
 #On your laptop:
 
-## Windows
+## Linux
 
 - if your computer is not already configured to be at 192.168.7.1 (it probably already is), configure it to be so: ```sudo ifconfig NETWORK_ADAPTER_NAME 192.168.7.1```
 - Then set up forwarding:
