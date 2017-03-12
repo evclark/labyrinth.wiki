@@ -9,6 +9,9 @@ route add default gw 192.168.7.1
 ```echo "nameserver 8.8.8.8" >> /etc/resolv.conf```
 
 #On your laptop:
+
+## Windows
+
 - if your computer is not already configured to be at 192.168.7.1 (it probably already is), configure it to be so: ```sudo ifconfig NETWORK_ADAPTER_NAME 192.168.7.1```
 - Then set up forwarding:
 ```
